@@ -1,0 +1,20 @@
+# Binaries and build output
+/bin/
+*.exe
+*.test
+*.out
+
+# Coverage
+coverage.out
+coverage.html
+
+# Local environment and runtime files
+.env
+*.local
+tasks.json
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
