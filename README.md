@@ -4,9 +4,9 @@ A structured, hands-on Go learning journal. I am using this repository to
 practice one topic at a time, write down what I learn, and build small projects
 that I can actually run.
 
-The folders start intentionally empty. The code, notes, and tests appear as I
-work through each topic — this is a learning log, not a collection of copied
-tutorials.
+The folders start with a small runnable starter, not a finished solution. The
+real code, notes, and tests appear as I work through each topic — this is a
+learning log, not a collection of copied tutorials.
 
 [![Go](https://img.shields.io/badge/Go-1.24%2B-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![CI](https://github.com/Tutul191020/go-learning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Tutul191020/go-learning-lab/actions/workflows/ci.yml)
@@ -42,11 +42,19 @@ written, and the commit is pushed.
 For every topic:
 
 1. Open the topic folder and read its `README.md`.
-2. Add `main.go` (and more files when needed).
+2. Open the starter `main.go` and replace the TODOs with your own code.
 3. Run it with `go run .` and write a few tests for the tricky parts.
-4. Record what I learned in the **Notes** section of that README.
+4. Record what you learned in the **Notes** section of that README.
 5. Tick the topic in this checklist and add a row to the learning log.
 6. Commit and push.
+
+Every topic already has a runnable starter. Running it proves the setup works
+before you write anything:
+
+```bash
+go run ./01-basics/variables
+go run ./03-concurrency/goroutines
+```
 
 **Definition of done:** the code compiles, I can explain it without looking at
 the tutorial, at least one test covers the behavior, and the notes contain the
